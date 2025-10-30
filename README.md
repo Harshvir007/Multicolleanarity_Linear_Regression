@@ -1,7 +1,7 @@
 # Multicolleanarity_Linear_Regression
 
 1. How We Find Multicollinearity
-You mentioned using the Pearson coefficient. This is a great first step!
+Pearson Cofficient
 •	What it does: A correlation matrix (using Pearson) shows you the pairwise relationship between two variables. If you see $X_1$ and $X_2$ have a correlation of 0.95, you definitely have a problem.
 •	The Limitation: What if $X_1$ isn't highly correlated with any single variable, but it can be almost perfectly predicted by $X_2 + X_3$? Pearson won't catch this "multi-variable" collinearity.
 The Better Tool: VIF
