@@ -13,7 +13,7 @@ o	VIF > 5: This is a red flag.
 o	VIF > 10: This indicates high multicollinearity and is a cause for concern.3
 So, while you start with a correlation matrix, you should confirm multicollinearity by calculating the VIF for each variable.
 ________________________________________
-2. How Ridge Regression Solves It
+2. How Ridge Regression Solves It?
 
 "shrinks the cofficients"
 •	The Problem: In a normal linear regression with multicollinearity, the coefficient estimates become very unstable.4 A tiny change in your data can cause one coefficient to shoot up to +1000 and its correlated partner to drop to -950. They are large, have high variance, and can't be trusted.
